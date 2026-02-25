@@ -1,0 +1,11 @@
+name: CopyUUID
+version: '1.0.0'
+main: org.ptrade.copyUUID.CopyUUID
+api-version: '1.21'
+
+commands:
+  copyUUID:
+    usage: /<command> <username>
+    description: Get Player Unique Id (Message can Be Copied)
+    permission: getUUID.getUUID
+
